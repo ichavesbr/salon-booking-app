@@ -1,7 +1,7 @@
 # 美容室予約・顧客管理システム (Hair Salon Booking &amp; Management System)
 
 > **Single-Store Booking &amp; Customer Management Web Application**
-> *Built with Next.js 15/16 (App Router), TypeScript, Tailwind CSS, Shadcn UI, Zustand, Zod, and Vitest.*
+> _Built with Next.js 15/16 (App Router), TypeScript, Tailwind CSS, Shadcn UI, Zustand, Zod, and Vitest._
 
 ![Build Passing](https://img.shields.io/badge/build-passing-brightgreen)
 ![Test Coverage](https://img.shields.io/badge/coverage-80%25-brightgreen)
@@ -28,14 +28,14 @@
 
 ## 担当工程 / Phases Covered
 
-| 工程 / Phase / Etapa | 担当 / Status | 詳細 / Details |
-| :--- | :---: | :--- |
-| **要件定義 (Requirements)** | ✅ 完全対応 (100%) | 機能・非機能要件の策定、ユースケース定義 / Functional &amp; Non-functional specs |
-| **基本設計 (Basic Design)** | ✅ 完全対応 (100%) | 画面一覧(7画面)および画面遷移図の設計 / 7-screen mapping &amp; flow diagram |
-| **詳細設計 (Detailed Design)** | ✅ 完全対応 (100%) | App Router構成、Zod Schema、Zustand Store、テスト仕様書 / Folder structure, Schemas, Stores &amp; Test Specs |
-| **実装 (Implementation)** | ✅ 完全対応 (100%) | フロントエンド構築、状態管理、バリデーション / Frontend UI, State management &amp; Form validation |
-| **単体・結合テスト (Testing)** | ✅ 完全対応 (100%) | Vitest + React Testing Library による自動テスト (Coverage >= 80%) |
-| **CI/CD・デプロイ (Deployment)** | ✅ 完全対応 (100%) | GitHub Actions (Automated QA), Vercel &amp; Cloudflare |
+| 工程 / Phase / Etapa             |   担当 / Status    | 詳細 / Details                                                                                               |
+| :------------------------------- | :----------------: | :----------------------------------------------------------------------------------------------------------- |
+| **要件定義 (Requirements)**      | ✅ 完全対応 (100%) | 機能・非機能要件の策定、ユースケース定義 / Functional &amp; Non-functional specs                             |
+| **基本設計 (Basic Design)**      | ✅ 完全対応 (100%) | 画面一覧(7画面)および画面遷移図の設計 / 7-screen mapping &amp; flow diagram                                  |
+| **詳細設計 (Detailed Design)**   | ✅ 完全対応 (100%) | App Router構成、Zod Schema、Zustand Store、テスト仕様書 / Folder structure, Schemas, Stores &amp; Test Specs |
+| **実装 (Implementation)**        | ✅ 完全対応 (100%) | フロントエンド構築、状態管理、バリデーション / Frontend UI, State management &amp; Form validation           |
+| **単体・結合テスト (Testing)**   | ✅ 完全対応 (100%) | Vitest + React Testing Library による自動テスト (Coverage >= 80%)                                            |
+| **CI/CD・デプロイ (Deployment)** | ✅ 完全対応 (100%) | GitHub Actions (Automated QA), Vercel &amp; Cloudflare                                                       |
 
 ---
 
@@ -95,7 +95,7 @@ npm install
 npm run dev
 ```
 
-ブラウザで [http://localhost:3000](https://www.google.com/url?sa=E&amp;q=http%3A%2F%2Flocalhost%3A3000) を開いて確認してください。
+ブラウザで [http://localhost:3000](https://www.google.com/url?sa=E&q=http%3A%2F%2Flocalhost%3A3000) を開いて確認してください。
 
 ### 4. テストの実行 (Run Automated Tests)
 
